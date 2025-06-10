@@ -1,0 +1,8 @@
+[package]
+name = "demo-rust-pbkdf2"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pbkdf2 = { version = "0.12", features = ["simple"] }
+rand_core = { version = "0.6", features = ["std"] }
